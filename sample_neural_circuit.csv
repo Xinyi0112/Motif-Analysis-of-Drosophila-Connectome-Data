@@ -1,0 +1,14 @@
+bodyId_pre,bodyId_post
+A, B
+A, D
+A, C
+B, D
+B, A
+C, D
+C, E
+E, D
+F, D
+F, G
+G, F
+G, D
+G, C
